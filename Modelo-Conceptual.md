@@ -1,0 +1,132 @@
+
+![PROYT](https://github.com/user-attachments/assets/a47c5d8d-1c24-494f-ac60-277404758d79)
+
+
+
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl64
+	{vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;
+	white-space:normal;}
+.xl65
+	{text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{text-align:center;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;}
+.xl67
+	{text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:none;
+	white-space:normal;}
+.xl68
+	{text-align:center;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:none;}
+.xl69
+	{mso-number-format:"Short Time";
+	text-align:center;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:none;}
+.xl70
+	{text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	white-space:normal;}
+.xl71
+	{text-align:center;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl72
+	{text-align:center;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+-->
+</style>
+</head>
+
+<body link="#5F5F5F" vlink="#919191">
+
+
+CONCEPTO | DESCRIPCION | OBSERVACIONES
+-- | -- | --
+USUARIOS JUGADORES | Representa Cuenta del sistema para jugadores |  
+USUARIOS ENTRENADORES | Representa Cuenta del sistema para entrenadores. |  
+PARTIDOS | Representa Competición en la que participa el equipo con contrincante. |  
+ENTRENAMIENTOS | Representa Sesión de preparación programada para los jugadores de un equipo en fechas específicos. |  
+ASISTENCIAS | Representa Registro de la presencia de jugadores en entrenamientos o partidos. |  
+REGISTRO DE PAGOS | Representa los Registro de los pagos realizados por los jugadores a su entrenador en efectivo. |   
+USUARIOS JUGADORES-PARTIDOS | Relaciona al jugador con sus partidos.  |
+USUARIOS JUGADORES-ENTRENAMIENTOS | Relaciona al jugador con sus entrenamientos.  |
+USUARIOS ENTRENADORES-PARTIDOS | Relaciona al entrenador con los partidos de los jugadores. |
+USUARIOS ENTRENADORES-ENTRENAMIENTOS | Relaciona al entrenador con los entrenamientos de los jugadores. | 
+USUARIOS ENTRENADORES-ASISTENCIAS | Relaciona al entrenador con las asistencias de los jugadores. | 
+USUARIOS ENTRENADORES-REGISTRO DE PAGOS | Relaciona al entrenador registrando los pagos de los jugadores. | 
+USUARIOS ENTRENADORES-USUARIOS JUGADORES | Relaciona al entrenador con los jugadores. |
+
+</body>
+
+</html>
