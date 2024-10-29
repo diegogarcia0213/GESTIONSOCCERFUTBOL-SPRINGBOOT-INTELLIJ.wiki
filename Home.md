@@ -1,1 +1,1 @@
-Welcome to the GESTIONSOCCERFUTBOL wiki!
+Welcome to the GESTIONSOCCERFUTBOL wiki
