@@ -1,1 +1,1 @@
-![CasosUsoIngSoft](https://github.com/user-attachments/assets/e4954fc0-1977-428e-ac18-7d0e9948271d)
+![CasosUsoIngSoft](https://github.com/user-attachments/assets/4a0d59b7-2c6d-48cc-9958-ee3d555cbbd1)
