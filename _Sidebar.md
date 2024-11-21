@@ -22,6 +22,6 @@
 
 **Prueba**
 
-* [Plan de pruebas 1.0](https://github.com/user-attachments/files/17853065/FORMATO.PLAN.DE.PRUEBAS.pdf)
+* [Plan de pruebas](https://github.com/user-attachments/files/17853065/FORMATO.PLAN.DE.PRUEBAS.pdf)
 
 ***
